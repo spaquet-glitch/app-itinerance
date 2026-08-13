@@ -146,11 +146,29 @@ Organismes et entreprises communautaires pouvant aider, de près ou de loin. Pou
 
 ### 7.5 Ce qui est commun aux quatre sections
 
+- **Conditions d'accès mises au premier plan** — voir ci-dessous. C'est l'apport principal des premières rencontres de terrain.
 - **Filtre par quartier** et tri par proximité si la personne autorise la localisation ponctuelle.
 - **Indicateur « ouvert maintenant »** calculé à partir des horaires.
 - **Appeler en un geste** depuis une fiche, et **ouvrir l'itinéraire** dans l'application de cartes de l'appareil.
 - **Date de dernière vérification** affichée sur chaque fiche. Une fiche non vérifiée depuis longtemps le dit clairement plutôt que de laisser croire qu'elle est à jour.
 - **Recherche texte** sur l'ensemble des fiches.
+
+### 7.6 Les conditions d'accès sont l'information décisive
+
+Les premières rencontres de terrain (§13) convergent sur un point que ce document avait sous-estimé : **ce qui détermine où une personne se rend n'est ni l'adresse ni l'horaire, mais les conditions d'entrée.**
+
+Deux exemples entendus : un service impose la douche à l'arrivée, un autre ne l'impose pas mais n'accueille que huit heures avant de remettre dehors. C'est cet écart qui décide, pas la distance. Autre cas : une personne vit avec son animal, que la plupart des hébergements refusent — elle ne renonce pas à l'animal, elle renonce à l'hébergement.
+
+Ces informations ne peuvent donc pas être reléguées en note de bas de fiche. Elles doivent être **structurées, filtrables et visibles avant de se déplacer** :
+
+- pièce d'identité ou carte d'assurance maladie exigée ou non
+- **durée d'accueil** — quelques heures, une nuit, un mois, prolongeable ou non
+- obligations à l'arrivée (douche, inscription préalable, heure limite)
+- **animaux acceptés ou non**, et existence d'une garde temporaire
+- public accueilli et motifs de refus courants
+- possibilité de **laisser ses affaires en sécurité** pendant le séjour
+
+Un déplacement inutile n'est pas une contrariété : il coûte de l'énergie, du temps, et parfois une nuit dehors.
 
 ---
 
@@ -160,7 +178,9 @@ Organismes et entreprises communautaires pouvant aider, de près ou de loin. Pou
 
 Ce choix découle directement des contraintes du §6 : il rend le fonctionnement hors ligne natif plutôt que rapporté, supprime le besoin d'un serveur et donc son coût et sa maintenance, rend toute modification traçable et relisible, et évite toute base de données contenant des informations sensibles. Son prix : la mise à jour passe par un déploiement, ce qui convient à des données de référence qui évoluent en semaines, et ne conviendra pas aux données temps réel des versions suivantes.
 
-**Structure d'une fiche.** Identifiant stable, nom, organisme responsable, adresse, coordonnées géographiques, quartier, téléphone, site web, description, services offerts, horaires réguliers, exceptions (jours fériés, fermetures saisonnières), tarifs, conditions d'accès, date de dernière vérification et par qui.
+**Structure d'une fiche.** Identifiant stable, nom, organisme responsable, adresse, coordonnées géographiques, quartier, téléphone, site web, description, services offerts, horaires réguliers, exceptions (jours fériés, fermetures saisonnières), tarifs, date de dernière vérification et par qui.
+
+Et surtout les **conditions d'accès du §7.6**, en champs structurés plutôt qu'en texte libre — pièce d'identité exigée, durée d'accueil, obligations à l'arrivée, animaux, public accueilli, entreposage des affaires. C'est ce qui rend le filtrage possible : « ouvert cette nuit, accepte les animaux, sans pièce d'identité » est une requête réaliste, et elle est impossible si l'information dort dans une phrase.
 
 Les horaires sont le point technique délicat : il faut représenter une récurrence hebdomadaire **et** ses exceptions. À traiter dès la conception du format, pas après.
 
@@ -192,7 +212,9 @@ Ces points bloquent le développement et n'ont pas de réponse aujourd'hui.
 5. **Les sources de données et leur licence de réutilisation** (§8).
 6. **La source météo** (§7.1).
 7. **Qui tient les données à jour dans la durée**, et à quel rythme les fiches sont re-vérifiées.
-8. **Le cadre de la validation terrain** — par quels organismes passer, et selon quelles règles éthiques (consentement, anonymat, dédommagement du temps donné).
+8. **Le cadre de la validation terrain** — par quels organismes passer, et selon quelles règles éthiques (consentement, anonymat, dédommagement du temps donné). Des rencontres ont déjà eu lieu (§13) **avant** que ce cadre soit fixé ; il faut le rattraper.
+9. **Où vivent les notes de terrain**, qui y a accès, et combien de temps elles sont conservées. Elles contiennent des données personnelles sensibles et **ne doivent pas entrer dans le dépôt**. À trancher avant d'en accumuler davantage.
+10. **Les trois besoins découverts sur le terrain et absents de la feuille de route** — garder ses affaires, refaire ses papiers, trouver du travail (§12). Entrent-ils dans la V1, sachant que ce sont les plus cités ?
 
 ---
 
@@ -206,10 +228,28 @@ Ces points bloquent le développement et n'ont pas de réponse aujourd'hui.
 | Elle est perçue comme un outil de surveillance | Rejet par le public visé, et rejet par les organismes qui feraient le lien | Aucune collecte, aucun compte, code ouvert et vérifiable — et c'est aussi ce qui motive le report de Spots (§2) |
 | Absence de licence | Le code ne peut légalement être ni réutilisé ni redistribué | Point 3 du §10 |
 | Le périmètre s'élargit en cours de route | La V1 ne sort jamais | §5 fait foi ; toute addition passe par une décision explicite |
+| **Le public visé n'a pas de téléphone** | L'application ne rejoint pas celles et ceux qui en ont le plus besoin | Les deux personnes rencontrées se sont fait voler leur téléphone (§12). Prévoir que l'information soit utilisable **par un tiers** — intervenante, organisme, pair — et pas seulement en autonomie. Question ouverte, pas résolue |
+| Les notes de terrain fuient ou sont conservées n'importe où | Préjudice direct à des personnes vulnérables, et rupture de confiance avec les organismes | Point 9 du §10 à trancher maintenant ; rien d'identifiant dans le dépôt (§13) |
 
 ---
 
-## 12. Après la V1
+## 12. Trois besoins que la feuille de route ne couvre pas
+
+Les premières rencontres de terrain (§13) ont fait ressortir trois besoins qui **n'apparaissent ni dans le `README.md`, ni dans les versions antérieures de ce document**. Ce n'est pas un détail de priorisation : nous avons bâti la feuille de route autour de *trouver des ressources*, et ce qui est exprimé en premier relève d'autre chose.
+
+**Garder ses affaires.** Les deux personnes rencontrées ont été volées, et les deux en ont parlé spontanément — pour l'une, ce fut la toute première chose dite. Ce qui disparaît enclenche le reste : sans téléphone on n'est pas rappelé pour un emploi, sans papiers plus rien n'avance, sans médicaments il faut refaire une démarche de santé. Un cas rapporté n'est même pas un vol : des affaires sorties pendant une absence lors d'un séjour en hébergement, et tout est perdu.
+
+**Refaire ses papiers.** Sans papiers : pas d'embauche, pas de bail, pas de prestation. Et les refaire demande des papiers, une adresse postale, parfois de l'argent — la boucle se referme. Un cas rencontré cumule : les cartes de compétence d'un métier de la construction ont été volées avec le reste, ce qui bloque directement l'accès au métier.
+
+**Travailler.** Les deux personnes veulent un emploi, et les deux gagnent déjà un peu d'argent par leurs propres moyens. Ce n'est pas une demande d'aide, c'est une demande de travail — et ce qui bloque est matériel : papiers, adresse, téléphone où être joint, moyen de se présenter propre.
+
+Deux autres besoins, plus circonscrits, ressortent aussi : **laver ses vêtements**, nommé explicitement au même rang qu'un endroit sûr où dormir, et **s'orienter en arrivant d'une autre ville** — sans réseau de bouche-à-oreille, au moment de vulnérabilité maximale. Ce dernier est peut-être le meilleur argument en faveur d'une application : pour qui vit ici depuis des années, le réseau humain bat n'importe quel outil ; pour qui arrive, il n'existe pas.
+
+**Ce document ne tranche pas** leur entrée en V1 — c'est le point 10 du §10. Il acte qu'ils existent, qu'ils sont les plus cités, et qu'ils ne peuvent pas être ignorés au motif qu'ils n'étaient pas prévus.
+
+---
+
+## 12 bis. Après la V1
 
 Dans l'ordre de priorité proposé, à revoir selon les retours du terrain :
 
@@ -227,5 +267,18 @@ Dans l'ordre de priorité proposé, à revoir selon les retours du terrain :
 - `README.md` — feuille de route, principes directeurs, avertissement
 - `mockup/` — prototype « Spots pour dormir » : parcours, tokens de design, choix d'accessibilité
 - Historique du dépôt — 3 pull requests fusionnées, 3 personnes contributrices, dépôt créé le 22 juillet 2026
+- **Notes de rencontres de terrain** — deux entrevues, plus une troisième partielle, menées par un membre de la communauté de pratique
+
+### Sur les notes de terrain
+
+Elles sont la source la plus précieuse de ce document et la seule qui ne vienne pas de nous. Trois précautions les entourent :
+
+**Rien d'identifiant n'apparaît ici**, ni dans les issues du dépôt. Les notes brutes contiennent des noms, des lieux fréquentés, des parcours de vie et des problèmes de santé. Elles ne doivent pas entrer dans le dépôt, ni public ni privé, tant que le point 9 du §10 n'est pas tranché.
+
+**Le consentement n'est pas documenté.** Les rencontres ont eu lieu avant que le cadre éthique soit fixé. Ce qui est repris ici est volontairement limité à des besoins généraux, non rattachables à une personne. Si le consentement est établi plus tard, on pourra en dire davantage ; l'inverse n'est pas possible.
+
+**Deux entrevues ne font pas une validation.** Ce qui converge sur deux personnes est un signal fort, pas une preuve. Les besoins du §12 doivent être reposés à d'autres avant d'être traités comme acquis. Une personne rencontrée a d'ailleurs manifesté le souhait de participer au projet — c'est la meilleure suite possible, et elle relève du cadre à fixer, pas de l'improvisation.
+
+---
 
 Tout ce qui n'est pas issu de ces sources est une **proposition** de l'auteur de ce document, à valider par la communauté de pratique. Les points du §10 sont explicitement laissés ouverts.
