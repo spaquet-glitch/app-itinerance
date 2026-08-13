@@ -22,3 +22,11 @@ skills/
 .aider*
 .continue/
 .windsurf/
+
+# =============================================================================
+# Fichiers système
+# Générés par le système d'exploitation, sans intérêt pour le projet.
+# =============================================================================
+
+# macOS
+.DS_Store
