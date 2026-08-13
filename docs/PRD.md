@@ -28,7 +28,7 @@ Concrètement, la V1 répond à quatre questions du quotidien :
 
 **Pourquoi la reporter.** C'est la fonctionnalité la plus risquée du projet, pour trois raisons cumulées :
 
-1. **Elle peut nuire aux personnes qu'elle vise.** Rendre public qu'un endroit est toléré est le meilleur moyen qu'il cesse de l'être. L'application deviendrait alors une carte des lieux à évacuer, consultable par n'importe qui.
+1. **Elle peut produire exactement l'inverse de son but.** L'intention d'origine est explicite : la fonctionnalité a été proposée pour permettre aux personnes **d'éviter le harcèlement policier** (§13). Or une liste publique des endroits tolérés est lisible par tout le monde, y compris par celles et ceux qui décident de la tolérance. Rendre public qu'un endroit est toléré est le meilleur moyen qu'il cesse de l'être — et l'application deviendrait une carte des lieux à évacuer. Le but est juste ; c'est le fait de le publier ouvertement qui le retourne.
 2. **Elle suppose une politique de modération qui n'existe pas.** Le mockup accepte des commentaires anonymes sans garde-fou : rien n'empêche le harcèlement, la désignation de personnes, ou les fausses alertes.
 3. **Elle exige une infrastructure que la V1 n'a pas besoin d'avoir.** Contributions en temps réel, péremption automatique des statuts, synchronisation hors ligne — là où le reste de la V1 tient sans serveur d'écriture.
 
@@ -235,7 +235,22 @@ Ces points bloquent le développement et n'ont pas de réponse aujourd'hui.
 
 ## 12. Trois besoins que la feuille de route ne couvre pas
 
-Les premières rencontres de terrain (§13) ont fait ressortir trois besoins qui **n'apparaissent ni dans le `README.md`, ni dans les versions antérieures de ce document**. Ce n'est pas un détail de priorisation : nous avons bâti la feuille de route autour de *trouver des ressources*, et ce qui est exprimé en premier relève d'autre chose.
+Les premières rencontres de terrain (§13) ont fait ressortir trois besoins qui **n'apparaissent ni dans le `README.md`, ni dans les versions antérieures de ce document**.
+
+### Pourquoi ils manquaient — l'écart entre deux canaux
+
+La feuille de route du README ne sort pas de notre imagination : elle reprend les propositions d'un **intervenant d'un organisme communautaire**, qui relayait ce qu'il entendait des personnes qu'il accompagne (§13). C'est une source sérieuse, et c'est la meilleure qu'on avait.
+
+Mais en comparant les deux canaux, un écart net apparaît :
+
+| | Ce qui remonte par l'intervenant | Ce qui remonte en rencontre directe |
+|---|---|---|
+| Nature | des **services à trouver** — spots, CLSC, hôpitaux, organismes, intervenants | des **choses perdues** — affaires, papiers, téléphone, médicaments — et du **revenu à gagner** |
+| Point de vue | ce que l'organisme peut offrir, et ce qu'on lui demande | ce qui occupe la personne quand on ne lui demande rien de précis |
+
+Ce n'est pas que l'intervenant se soit trompé. C'est qu'on décrit à un organisme ce qu'un organisme peut régler. Le vol d'un téléphone, des papiers à refaire, l'envie de travailler comme laveur de vaisselle : ça ne correspond au guichet de personne, donc ça ne remonte pas par ce canal.
+
+**La conséquence pour la méthode** est plus importante que la liste elle-même : les deux canaux ne sont pas redondants, et aucun ne remplace l'autre. Il faut continuer les deux.
 
 **Garder ses affaires.** Les deux personnes rencontrées ont été volées, et les deux en ont parlé spontanément — pour l'une, ce fut la toute première chose dite. Ce qui disparaît enclenche le reste : sans téléphone on n'est pas rappelé pour un emploi, sans papiers plus rien n'avance, sans médicaments il faut refaire une démarche de santé. Un cas rapporté n'est même pas un vol : des affaires sorties pendant une absence lors d'un séjour en hébergement, et tout est perdu.
 
@@ -268,6 +283,7 @@ Dans l'ordre de priorité proposé, à revoir selon les retours du terrain :
 - `mockup/` — prototype « Spots pour dormir » : parcours, tokens de design, choix d'accessibilité
 - Historique du dépôt — 3 pull requests fusionnées, 3 personnes contributrices, dépôt créé le 22 juillet 2026
 - **Notes de rencontres de terrain** — deux entrevues, plus une troisième partielle, menées par un membre de la communauté de pratique
+- **Propositions d'un intervenant** d'un organisme communautaire de Québec, transmises par messagerie privée — relayant ce qu'il entend des personnes qu'il accompagne. **C'est la source de la feuille de route du `README.md`** : les deux sections « Spots pour dormir » et « Annuaire des ressources de santé et de services » en reprennent le contenu presque terme pour terme, registre des travailleuses et travailleurs de rue compris
 
 ### Sur les notes de terrain
 
