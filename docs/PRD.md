@@ -7,6 +7,55 @@
 
 ---
 
+## Qu'est-ce qu'un PRD, et pourquoi celui-ci
+
+*Cette section s'adresse à celles et ceux qui découvrent le format. Si vous le connaissez, passez au §1.*
+
+**PRD** veut dire *Product Requirements Document* — document d'exigences produit. C'est le document qui répond à **quoi, pour qui et pourquoi**, avant qu'on écrive du code. Il tient en une phrase : *ce qu'on construit, pour qui, et ce qu'on ne construit pas.*
+
+### À quoi il sert concrètement
+
+**Il met les décisions par écrit pour qu'on puisse les contester.** C'est sa vraie fonction. Une décision prise dans une conversation se perd, se déforme, et se redécouvre trois mois plus tard quand elle coûte cher à changer. Écrite, elle a un endroit où être discutée.
+
+**Il rend le désaccord possible.** Tant que le périmètre reste implicite, chacun travaille sur sa propre version du projet sans le savoir. Ce document expose la sienne — notamment au §2, où il propose de reporter « Spots pour dormir » après la V1. Si l'équipe n'est pas d'accord, tant mieux : c'est exactement ce à quoi il sert.
+
+**Il protège contre l'élargissement silencieux.** Une V1 qui n'a pas de frontière écrite n'est jamais finie. Le §5 dit ce qui n'entre pas, et c'est la partie la plus utile du document.
+
+**Il nomme ce qu'on ne sait pas.** Le §10 liste huit points sans réponse. Les écrire évite de les confondre avec des choses déjà tranchées.
+
+### Ce que ce document n'est pas
+
+| Ce n'est pas… | …et donc |
+|---|---|
+| un **cahier des charges technique** | il ne choisit pas la stack, le langage ni la base de données (c'est le point 2 du §10) |
+| une **maquette** | il ne conçoit aucun écran ; il dit ce qu'ils doivent permettre |
+| un **plan de projet** | aucune date, aucune tâche, aucune estimation |
+| une **décision prise** | tout ici est une **proposition** à valider par la communauté de pratique |
+| un **substitut à la validation terrain** | rien ne remplace le fait d'aller demander aux personnes concernées (#10) |
+
+### Pourquoi ce projet en a besoin
+
+Le `README.md` décrit une feuille de route complète — sept sections, de « Spots pour dormir » au calendrier d'activités. Mais rien n'y dit **ce qui sort en premier**, ni à quelles conditions, ni ce qu'on accepte de laisser de côté pour y arriver.
+
+Avec des personnes bénévoles, contributrices par intermittence, ce flou se paie vite : deux personnes peuvent travailler des semaines en croyant construire la même chose.
+
+### Comment le lire
+
+| Vous avez… | Lisez |
+|---|---|
+| **5 minutes** | §1 Résumé, §2 la décision à trancher, §5 ce qui est exclu |
+| **envie de contester quelque chose** | §2 et §10 — c'est là que sont les choix discutables |
+| **l'intention de développer** | §6 contraintes, §7 le contenu de la V1, §8 les données |
+| **un doute sur d'où ça sort** | §13 les sources, qui distingue ce qui est documenté de ce qui est proposé |
+
+### Comment il évolue
+
+Comme le code : par pull request, discutée en issue. Il n'appartient à personne en particulier et **il a vocation à être corrigé**. Il l'a d'ailleurs déjà été — le §12 attribuait la feuille de route à l'équipe alors qu'elle vient d'un intervenant.
+
+Quand une décision du §10 est tranchée, elle sort de la liste et rejoint le corps du document. Quand une hypothèse est démentie par le terrain, c'est le document qui a tort, pas le terrain.
+
+---
+
 ## 1. Résumé
 
 L'information dont ont besoin les personnes en situation d'itinérance existe déjà : elle est publiée par les CLSC, les hôpitaux, les organismes communautaires, les refuges. Elle est simplement dispersée sur des dizaines de sites, souvent périmée, et pratiquement inaccessible depuis un téléphone sans forfait de données.
