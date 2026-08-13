@@ -5,6 +5,8 @@
 **Territoire :** agglomération de Québec
 **Dernière mise à jour :** 13 août 2026
 
+> **Un PRD par version.** Ce document décrit la V1 et ne sera pas réécrit pour la suite : la V2 aura son propre `docs/PRD-v2.md`. Celui-ci reste alors en place comme trace de ce qui avait été décidé, et de pourquoi — y compris les décisions qui se révéleront mauvaises.
+
 ---
 
 ## Qu'est-ce qu'un PRD, et pourquoi celui-ci
